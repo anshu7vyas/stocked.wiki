@@ -15,3 +15,13 @@ Weekly progress on the app will be documented here.
 - Next up:
   - Complete Add Item activity.
   - Implement navigation drawer.
+
+####entry 10/08/2015
+- Implemented navigation drawer.
+- Added elements in Add Item activity.
+- Problems faced:
+  - Getting a NullPointerExection in savedInstanceState. Working on resolving it.
+  - Passing data between activities.
+- Next up:
+  - Work on login screen.
+  - Work on data flow between activities.
