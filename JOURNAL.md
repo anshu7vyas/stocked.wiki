@@ -25,3 +25,19 @@ Weekly progress on the app will be documented here.
 - Next up:
   - Work on login screen.
   - Work on data flow between activities.
+
+####entry 10/15/2015
+- Implemented SQLiteDatabase.
+- Added TabLayout.
+- Unimplemented Navigation Drawer.
+- Created different fragment layouts for the tabs.
+- Problems faced:
+  - Getting data from the database into the desired fragments.
+  - Creating multiple tables in the database and linking them with Content Provider.
+  - Toolbar overlapping Statusbar.
+  - Keeping code modular.
+- Next up:
+  - Resolve the database issues and display data on the fragments of the app.
+  - Implement the shopping list tab completely.
+  - Add icons to TabLayout.
+
