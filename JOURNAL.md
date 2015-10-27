@@ -41,3 +41,14 @@ Weekly progress on the app will be documented here.
   - Implement the shopping list tab completely.
   - Add icons to TabLayout.
 
+####entry 10/22/2015
+- Sort out data model.
+- Resolved - Toolbar overlapping Statusbar.
+- Resolved - Getting data from the database into the desired fragments.
+- Problem faced:
+  - Implementing recycler view for home Activity.
+  - Images database - file system or blob?
+  - Retrieving data from database.
+- Next up:
+  - Shopping list tab - user can create and strike through items on the go.
+  - Recycler view for home activity.
