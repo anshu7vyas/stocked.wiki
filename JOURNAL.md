@@ -43,7 +43,7 @@ Weekly progress on the app will be documented here.
 
 ####entry 10/22/2015
 - Sort out data model.
-- Resolved - Toolbar overlapping Statusbar.
+- Resolved - Toolbar overlapping Status bar.
 - Resolved - Getting data from the database into the desired fragments.
 - Problem faced:
   - Implementing recycler view for home Activity.
@@ -52,3 +52,24 @@ Weekly progress on the app will be documented here.
 - Next up:
   - Shopping list tab - user can create and strike through items on the go.
   - Recycler view for home activity.
+
+####entry 10/29/2015
+- Changes in data model.
+- Resolved - images database not implementing for now.
+- Problem faced:
+ - Seekbar for expiry date and notify data not working.
+ - Retreiving data from database.
+- Next up:
+ - Shopping list tab
+ - Displaying database entries.
+
+####entry 11/5/2015:
+- Database entries showing up in Log.i
+- Read Google Barcode API documentation.
+- Barcode vs. OCR (Pros and Cons)
+- Problem faced:
+ - Parcelable vs. Serializable.
+ - Displaying data in fragment sent from activity.
+ - Data Transition in ViewPager and TabLayout.
+- Next up:
+ - Displaying database entries in ListView.
