@@ -73,3 +73,12 @@ Weekly progress on the app will be documented here.
  - Data Transition in ViewPager and TabLayout.
 - Next up:
  - Displaying database entries in ListView.
+
+####entry 11/12/2015:
+- Implemented ListView for the home fragment.
+- Database entries are displayed in the listView.
+- Problems faced:
+  - Passing java objects to fragments using ViewPager Adapter.
+  - Understanding the flow of data from the sqlite database and UI.
+- Next up:
+  - Implement timeline fragment, using flags 'Stocked' 'Consumed' 'Expired'
