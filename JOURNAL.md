@@ -77,6 +77,7 @@ Weekly progress on the app will be documented here.
 ####entry 11/12/2015:
 - Implemented ListView for the home fragment.
 - Database entries are displayed in the listView.
+- corrected variable names according to naming conventions.
 - Problems faced:
   - Passing java objects to fragments using ViewPager Adapter.
   - Understanding the flow of data from the sqlite database and UI.
