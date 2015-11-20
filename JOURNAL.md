@@ -95,4 +95,6 @@ Weekly progress on the app will be documented here.
 - Next up:
   - Implement timeline fragment, using flags 'Stocked' 'Consumed' 'Expired'
   - Implement Notification Service for product expiry alerts.
+  - Change editText views to date picker.
+  - Replace Activity with alert dialog boxes.
 
