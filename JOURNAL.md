@@ -58,7 +58,7 @@ Weekly progress on the app will be documented here.
 - Resolved - images database not implementing for now.
 - Problem faced:
  - Seekbar for expiry date and notify data not working.
- - Retreiving data from database.
+ - Retrieving data from database.
 - Next up:
  - Shopping list tab
  - Displaying database entries.
@@ -83,3 +83,16 @@ Weekly progress on the app will be documented here.
   - Understanding the flow of data from the sqlite database and UI.
 - Next up:
   - Implement timeline fragment, using flags 'Stocked' 'Consumed' 'Expired'
+
+####entry 11/19/2015:
+- Implemented ListView for shoppingList fragment.
+- Deletion of products from the Home and the Shopping Fragment on LongPress.
+- Problems faced:
+  - Using same database to display items in shopping fragment. Adding items which are not going to be in
+    the Home Fragment.
+  - Setting the ViewPager according to the fragment number.
+  - Setting up flags for data to be shown in the HomeFragment and the Shopping List Fragment.
+- Next up:
+  - Implement timeline fragment, using flags 'Stocked' 'Consumed' 'Expired'
+  - Implement Notification Service for product expiry alerts.
+
