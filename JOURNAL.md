@@ -98,3 +98,26 @@ Weekly progress on the app will be documented here.
   - Change editText views to date picker.
   - Replace Activity with alert dialog boxes.
 
+####entry 11/26/2015:
+- Displayed Category of item in the ListView
+- Sorted data in the ListView as decreasing order of the expiry dates.
+- Implemented delete dialog box.
+- Problems faced:
+  - Developing logic for the decrementing the expiry date everyday.
+  - Storing expiry date in database as text or int.
+- Next up:
+  - A little better UI
+  - Fix: onClick deletion bug
+  - Create view for Timeline Fragment.
+
+####entry 12/03/2015:
+- Drastic Changes in the UI
+- Replaced editTexts for expiry with DatePicker Dialog for better User Experience
+- Fixed: onClick deletion bug.
+- Used Joda.Time library for Android. ([joda-time-android](https://github.com/dlew/joda-time-android))
+- Problem faced:
+  - Java date API.
+  - Developing logic for the decrementing the expiry date everyday.
+- Next up:
+  - Notification Service
+
