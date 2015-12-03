@@ -103,7 +103,7 @@ Weekly progress on the app will be documented here.
 - Sorted data in the ListView as decreasing order of the expiry dates.
 - Implemented delete dialog box.
 - Problems faced:
-  - Developing logic for the decrementing the expiry date everyday.
+  - Developing functionality for the decrementing the expiry date everyday.
   - Storing expiry date in database as text or int.
 - Next up:
   - A little better UI
@@ -117,7 +117,7 @@ Weekly progress on the app will be documented here.
 - Used Joda.Time library for Android. ([joda-time-android](https://github.com/dlew/joda-time-android))
 - Problem faced:
   - Java date API.
-  - Developing logic for the decrementing the expiry date everyday.
+  - Developing functionality for the decrementing the expiry date everyday.
 - Next up:
   - Notification Service
 
