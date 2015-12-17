@@ -121,3 +121,14 @@ Weekly progress on the app will be documented here.
 - Next up:
   - Notification Service
 
+####entry 12/10/2015:
+- Added timelineFragment view
+- Fixed: expiry days 
+- Added tags for stocked and expired items in TimelineFragment view
+- Added notification receiver.
+- Problem faced:
+  - Adding listeners to Notification buttons.
+- Next up:
+  - Documentation
+
+####entry 12/17/2015:
