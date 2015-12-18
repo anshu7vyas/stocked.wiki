@@ -132,3 +132,11 @@ Weekly progress on the app will be documented here.
   - Documentation
 
 ####entry 12/17/2015:
+- Updated description of all methods and layout files
+- Implemented Notification service.
+- User can dynamically update the item state.
+- Timeline view shows Consumed, Stocked and Expired item tags.
+- AlertDialog for explicitly asking users about the items about to expire.
+- Problems Faced:
+  - Updating list view of HomeFragment after onDialogDismiss
+  - transferring data from fragment to Activity.
