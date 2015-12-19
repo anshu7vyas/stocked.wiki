@@ -1,1 +1,1 @@
-Welcome to the GroceryManagR wiki!
+Welcome to the Stocked! wiki!
