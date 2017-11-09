@@ -1,14 +1,14 @@
-##Function under test: Add/Remove item(s) from Shopping List
+## Function under test: Add/Remove item(s) from Shopping List
 
-####Test Objectives:
+#### Test Objectives:
 
 Test that shopping list Fragment core features are functioning properly
 
-####Hardware and Software setup:
+#### Hardware and Software setup:
 
 User has Stocked! Application installed on their device.
 
-####Test Cases:
+#### Test Cases:
 
 - Shopping List Tab
 
