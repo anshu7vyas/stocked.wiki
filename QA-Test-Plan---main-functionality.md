@@ -1,14 +1,14 @@
-##Function under test: Add an item to track
+## Function under test: Add an item to track
 
-####Test Objectives:
+#### Test Objectives:
 
 Test that home fragment core features are functioning properly
 
-####Hardware and Software setup:
+#### Hardware and Software setup:
 
 User has Stocked! Application installed on their device.
 
-####Test Cases:
+#### Test Cases:
 
 - Home Tab
 
